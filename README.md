@@ -42,67 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[MongoDB Enterprise Advanced Security & Atlas Encryption](https://mongodb.com)**  
-
-  Comprehensive database security suite offering Client-Side Field-Level Encryption (CSFLE), Queryable Encryption, KMIP/cloud KMS-backed encryption at rest, LDAP/Kerberos/OIDC authentication, and granular auditing.
-
-
-
-- **[Cyral](https://cyral.com)**  
-
-  Stateless, cloud-native database security control plane delivering identity-aware access policies, real-time SQL query monitoring, dynamic data masking, and threat protection without modifying databases or apps.
-
-
-
-- **[StrongDM](https://strongdm.com)**  
-
-  Zero-trust privileged access management (PAM) platform centralizing SSO-backed authentication, fine-grained authorization, credential brokering, and full query/session replay across relational and NoSQL databases.
-
-
-
-- **[Teleport (Enterprise / Cloud)](https://goteleport.com)**  
-
-  Identity-native infrastructure access platform replacing static database passwords with short-lived X.509 certificates, RBAC, and complete SQL/NoSQL session recording.
-
-
-
-- **[Imperva Data Security Fabric](https://imperva.com)**  
-
-  Enterprise Database Activity Monitoring (DAM) and data protection suite providing real-time query auditing, SQL injection blocking, behavioral anomaly detection, and compliance reporting.
-
-
-
-- **[Wiz (Cloud Security & DSPM)](https://wiz.io)**  
-
-  Agentless Cloud-Native Application Protection Platform (CNAPP) and Data Security Posture Management (DSPM) solution identifying unencrypted databases, exposed PII, and toxic attack paths.
-
-
-
-- **[Thales CipherTrust Transparent Encryption (formerly Vormetric)](https://thalesgroup.com)**  
-
-  Enterprise data-at-rest encryption, privileged user access control, and centralized KMIP key management platform protecting structured databases across on-premises and multi-cloud environments.
-
-
-
-- **[HCP Vault (HashiCorp Cloud Platform)](https://hashicorp.com)**  
-
-  Managed enterprise secrets management and Encryption-as-a-Service platform providing dynamic short-lived database credentials, Transit encryption, and centralized key lifecycle management.
-
-
-
-- **[Okta Workforce & Customer Identity Cloud](https://okta.com)**  
-
-  Cloud identity and access management (IAM) platform providing SSO, MFA, OIDC/OAuth token federation, and automated lifecycle governance for database access proxies and cloud data platforms.
-
-
-
-- **[Palo Alto Networks Prisma Cloud](https://paloaltonetworks.com)**  
-
-  Comprehensive CNAPP platform securing cloud databases through posture management (CSPM), data security posture management (DSPM), workload protection, and identity security.
-
-
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Palo Alto Networks Prisma Cloud](https://paloaltonetworks.com)** | Comprehensive CNAPP platform securing cloud databases through posture management (CSPM), data security posture management (DSPM), workload protection, and identity security. | Starts at ~\,000–\,000+/year (Business Edition baseline) | **30-day free trial** (full CNAPP/CSPM evaluation via AWS Marketplace or sales PoC) | ~\+ market cap (~\.5B–\.5B annual revenue) |
+| **[Thales CipherTrust Transparent Encryption (formerly Vormetric)](https://thalesgroup.com)** | Enterprise data-at-rest encryption, privileged user access control, and centralized KMIP key management platform protecting structured databases across on-premises and multi-cloud environments. | Starts at €165/month (via Data Protection on Demand cloud tier) | **30-day free trial** (DPoD) / **90-day trial** (CipherTrust Manager) + free-forever Community Edition | ~\ market cap (~\–\ annual revenue) |
+| **[Okta Workforce & Customer Identity Cloud](https://okta.com)** | Cloud identity and access management (IAM) platform providing SSO, MFA, OIDC/OAuth token federation, and automated lifecycle governance for database access proxies and cloud data platforms. | Starts at \/user/month (Starter plan, \,500 annual minimum) | **30-day free trial** (full Workforce Identity SSO/MFA evaluation) | ~\.7B market cap (~\.9B–\.2B annual revenue) |
+| **[Wiz (Cloud Security & DSPM)](https://wiz.io)** | Agentless Cloud-Native Application Protection Platform (CNAPP) and Data Security Posture Management (DSPM) solution identifying unencrypted databases, exposed PII, and toxic attack paths. | Starts at ~\,000+/year (asset-based SaaS subscription) | **Free Risk Assessment / PoC trial** (agentless API scan across AWS, Azure, GCP, or OCI) | \ acquisition by Google (>\ ARR) |
+| **[MongoDB Enterprise Advanced Security & Atlas Encryption](https://mongodb.com)** | Comprehensive database security suite offering Client-Side Field-Level Encryption (CSFLE), Queryable Encryption, KMIP/cloud KMS-backed encryption at rest, LDAP/Kerberos/OIDC authentication, and granular auditing. | Starts at \.011/hour (Flex) or ~\/month (dedicated cluster) | **Free forever (M0):** 512 MB storage, shared vCPU/RAM, ~100 ops/sec, 1 cluster/project | ~\–\ market cap (~\.5B–\.9B annual revenue) |
+| **[HCP Vault (HashiCorp Cloud Platform)](https://hashicorp.com)** | Managed enterprise secrets management and Encryption-as-a-Service platform providing dynamic short-lived database credentials, Transit encryption, and centralized key lifecycle management. | Starts at \.62/hour (~\–\/month Dev tier); Production from \.58/hour + \/client/month | **\ introductory trial credit** for new HCP sign-ups (Dev tier capped at 25 clients) | \.4B acquisition by IBM (~\ annual revenue) |
+| **[Imperva Data Security Fabric](https://imperva.com)** | Enterprise Database Activity Monitoring (DAM) and data protection suite providing real-time query auditing, SQL injection blocking, behavioral anomaly detection, and compliance reporting. | Enterprise quote-based (typically ~\,000+/year depending on monitored data stores) | **Guided PoC / Live Demo** (no self-serve trial; scoped enterprise sandbox evaluation) | \.6B acquisition by Thales (~\ annual revenue) |
+| **[Teleport (Enterprise / Cloud)](https://goteleport.com)** | Identity-native infrastructure access platform replacing static database passwords with short-lived X.509 certificates, RBAC, and complete SQL/NoSQL session recording. | Starts at ~\–\/resource/month (Enterprise minimums ~\,000/year) | **Free trial** (Cloud-hosted evaluation) + free Community Edition (with commercial usage caps) | \.1B valuation (~\–\+ ARR) |
+| **[StrongDM](https://strongdm.com)** | Zero-trust privileged access management (PAM) platform centralizing SSO-backed authentication, fine-grained authorization, credential brokering, and full query/session replay across relational and NoSQL databases. | Starts at ~\/user/month (typically 10–20 user minimum) | **14-day free trial** (or guided enterprise PoC) | \ valuation (acquired by Delinea; ~\–\ est. revenue) |
+| **[Cyral](https://cyral.com)** | Stateless, cloud-native database security control plane delivering identity-aware access policies, real-time SQL query monitoring, dynamic data masking, and threat protection without modifying databases or apps. | Starts at ~\/identity/month (tier-based/consumption model) | **Free trial / guided PoC** (sidecar deployment evaluation; now part of Varonis DAM) | \.1M total funding (acquired by Varonis; ~\–\ est. revenue) |
 
 ## Open-Source GitHub Projects
 
